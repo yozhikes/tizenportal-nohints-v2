@@ -1,5 +1,5 @@
 {
-  "version": "1120.2.0",
+  "version": "1120.2.1",
   "type": "module",
   "packageType": "mods",
   "websiteURL": "https://axelnanol.github.io/tizenportal/dist/index.html?v=1120",
@@ -19,8 +19,8 @@
   ],
   "license": "MIT",
   "author": "Axel Nanol",
-  "name": "tizenportal-nohints-v2",
-  "appName": "TizenPortal No Hints V2",
+  "name": "tizenportal-nohints-v21",
+  "appName": "TizenPortal No Hints V2.1",
   "main": "tizenportal.js",
-  "description": "Unofficial TizenPortal 1120: hidden site hints, iframe pointer handoff, fullscreen Back and opt-in frame ad blocking"
+  "description": "1120 NoHints with frame cursor and fullscreen Back, without inherited iframe ad blocking"
 }
